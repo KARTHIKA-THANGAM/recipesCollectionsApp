@@ -36,3 +36,7 @@
     transform: rotate(360deg);
   }
 }
+.app-container{
+  background-image: linear-gradient(to top,rgb(0, 110, 255),rgb(113, 0, 128));
+  background-size: cover;
+}
